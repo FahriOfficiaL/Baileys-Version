@@ -1,0 +1,1 @@
+echo '{ "version": [2, 3000, 1023223821] }' > baileys-version.json
